@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anesthesiacalc"
+version = "1.0.0"
+description = "Work out anesthesia units and payment per case, and flag what will bounce."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Yogesh Ramasubbu"}]
+keywords = ["anesthesia", "rcm", "medical-billing", "base-units", "cpt"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamjohnyogesh-bit/codifyre-ai-anesthesiacalc"
+
+[tool.setuptools]
+packages = ["anesthesiacalc"]
